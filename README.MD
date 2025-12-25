@@ -68,8 +68,7 @@ Si el saldo disponible es menor que el total con comisiones,
 el sistema muestra un mensaje de "Saldo insuficiente" 
 y no permite realizar el pago.
 
-## Capturas de pantalla
-![Pantalla principal](img/sp.jpg)
+
 
 📝 Notas
 El sistema soporta comisiones automáticas para PayPal y 
@@ -77,4 +76,8 @@ Transferencia Bancaria.
 
 La interfaz utiliza FlatLaf para bordes redondeados y diseño moderno.
 
-Los valores monetarios están formateados con separador de miles
+Los valores monetarios están formateados con separador de miles ```
+
+```
+## Interfaz grafica
+![Pantalla principal](img/sp.jpg)
